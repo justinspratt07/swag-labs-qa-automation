@@ -1,0 +1,14 @@
+{
+  "name": "swag-labs-qa-test-repo",
+  "version": "1.0.0",
+  "description": "CS469 Unit 3 QA test plan and Playwright smoke tests for the Swag Labs web application.",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:report": "playwright show-report"
+  },
+  "devDependencies": {
+    "playwright": "^1.60.0"
+  }
+}

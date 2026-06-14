@@ -1,0 +1,12 @@
+Test Case ID,Scenario,Precondition/Input,Expected Result
+TC-001,Login with valid user,Valid credentials entered,Inventory page loads and menu/cart controls are available.
+TC-002,Login with invalid user,Invalid username or password entered,User remains on login page and sees a meaningful error message.
+TC-003,Sort products,User is logged in on inventory page,Products sort by selected option without missing or duplicated items.
+TC-004,Add item to cart,User is on inventory page,Cart badge increments and selected item appears in cart.
+TC-005,Remove item from cart,Cart contains at least one item,Cart badge decrements and item no longer appears in cart.
+TC-006,Checkout missing required field,Cart contains at least one item,System prevents continuation and displays required-field message.
+TC-007,Complete checkout,Valid checkout information entered,Order completion page appears with confirmation message.
+TC-008,Logout after activity,User is logged in and has performed cart actions,User returns to login page and protected pages are not available without login.
+TC-009,Keyboard-only navigation,User uses keyboard only,Focusable controls are reachable and visible in logical order.
+TC-010,Basic session/security check,User logs in and logs out,Session does not expose sensitive data and protected workflow is not accessible after logout.
+

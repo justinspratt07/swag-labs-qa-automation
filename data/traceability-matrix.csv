@@ -1,0 +1,14 @@
+Feature ID,Feature Area,Testing Focus,Related Test Cases
+FT-01,Authentication,"Valid login, invalid login, locked/blocked user behavior, logout, session state after logout.","TC-001; TC-002; TC-008; TC-010"
+FT-02,Inventory Page,"Product list loads, item names/descriptions/prices display, sort options function correctly, images appear.",TC-003
+FT-03,Product Detail,"Product detail page opens, product data matches inventory page, back navigation returns to inventory.",Manual exploratory coverage
+FT-04,Cart Management,"Add/remove item buttons, cart badge count, cart content, active session persistence.","TC-004; TC-005"
+FT-05,Checkout Information,"Required field validation, acceptable character input, blank and boundary data behavior.",TC-006
+FT-06,Checkout Overview,"Item list, price totals, tax display, cancel behavior, finish button behavior.",TC-007
+FT-07,Order Completion,"Confirmation message, post-order navigation, cart state after completion.",TC-007
+FT-08,Navigation and Menu,"Sidebar/menu behavior, reset app state, about link, logout, browser navigation.",TC-008
+FT-09,Compatibility,"Chrome, Edge, and Firefox support on Windows 11 using common desktop resolutions.",Manual/browser matrix coverage
+FT-10,Accessibility and Usability,"Keyboard navigation, focus order, labels, error messaging, readable layout, color contrast.",TC-009
+FT-11,Basic Security,"HTTPS behavior, cookie/session attributes where observable, input validation, error handling, no sensitive data exposure.",TC-010
+FT-12,Performance,"Login, inventory load, cart update, and checkout completion response within planned thresholds.",Manual/performance coverage
+
