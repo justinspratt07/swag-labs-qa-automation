@@ -64,6 +64,12 @@ test.describe('Swag Labs smoke and regression coverage', () => {
     await page.locator('[data-test="continue"]').click();
 
     await expect(page.locator('[data-test="error"]')).toContainText('First Name is required');
+    await page.locator('[data-test="firstName"]').fill('Test');
+    await page.locator('[data-test="continue"]').click();
+    await expect(page.locator('[data-test="error"]')).toContainText('Last Name is required');
+    await page.locator('[data-test="lastName"]').fill('User');
+    await page.locator('[data-test="continue"]').click();
+    await expect(page.locator('[data-test="error"]')).toContainText('Postal Code is required');
   });
 
   test('TC-007 completes checkout with valid information', async ({ page }) => {
@@ -90,5 +96,8 @@ test.describe('Swag Labs smoke and regression coverage', () => {
 
     await expect(page).toHaveURL(/\/$/);
     await expect(page.getByRole('button', { name: 'Login' })).toBeVisible();
+    await page.goto('/inventory.html');
+    await expect(page).toHaveURL(/\/$/);
+    await expect(page.locator('[data-test="error"]')).toContainText('You can only access');
   });
 });

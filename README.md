@@ -24,6 +24,7 @@ The base URL can be changed with the `BASE_URL` environment variable.
 
 ```bash
 npm install
+npx playwright install
 npm test
 ```
 
@@ -51,3 +52,9 @@ Manual testing artifacts in `data/` cover usability, accessibility, compatibilit
 
 The included workflow installs dependencies, installs Playwright browsers, runs the test suite, and uploads the HTML report when tests fail or complete.
 
+
+## Ownership and verified coverage
+
+This is a QA project for Sauce Labs’ public demo application; Justin Spratt did not build the Swag Labs storefront. The work demonstrated here is the test strategy, cases, traceability, and automation.
+
+Seven automated tests cover eight case IDs (TC-004 and TC-005 share one test). Checkout verifies first name, last name, and postal code errors; logout verifies protected inventory access is rejected. The latest local portfolio run used Chromium. Firefox and WebKit are configured, but their execution must be verified separately before claiming cross-browser results. Manual accessibility, security, compatibility, and performance cases are planned coverage, not completed audits.
