@@ -49,7 +49,8 @@ test.describe('Swag Labs smoke and regression coverage', () => {
     await expect(page.locator('.shopping_cart_badge')).toHaveText('1');
 
     await page.locator('.shopping_cart_link').click();
-    await expect(page.locator('.inventory_item_name')).toHaveText('Sauce Labs Backpack');
+    await expect(page).toHaveURL(/cart\.html$/);
+    await expect(page.locator('.cart_item .inventory_item_name')).toHaveText('Sauce Labs Backpack');
 
     await page.locator('[data-test="remove-sauce-labs-backpack"]').click();
     await expect(page.locator('.cart_item')).toHaveCount(0);
